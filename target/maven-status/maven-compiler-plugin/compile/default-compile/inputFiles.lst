@@ -1,0 +1,11 @@
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/config/OpenApiConfig.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/config/QuartzConfig.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/repository/OrderRepository.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/model/EligibilityEvaluationSummary.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/model/Order.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/OrdersServiceApplication.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/service/OrderService.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/model/RepaymentPerformanceSummary.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/model/FeesAndCharges.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/jobs/OrdersBackupJob.java
+/Users/samuelchavezlopez/Desktop/Microservicio-Kafka/Version2-Ajustada-Validaciones/orders-service/src/main/java/com/micro/ordersconsumer/controller/OrderController.java
